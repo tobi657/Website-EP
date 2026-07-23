@@ -541,6 +541,11 @@ VALUES
   height: 36px;
 }
 
+.values__img,
+.values__description {
+  width: 50%;
+}
+
 .value__img {
   width: 20px;
   height: 20px;
